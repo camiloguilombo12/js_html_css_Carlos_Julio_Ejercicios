@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Account System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+
+<button onclick="showSection('createAccount')">Create Account</button>
+
+<button onclick="showSection('operations')">Bank Operations</button>
+
+<button onclick="showSection('accounts')">Accounts</button>
+
+</nav>
+
+    <h1>Bank Account System</h1>
+
+    <!--seccion para crear la cuenta-->
+    <section id="createAccount">
+
+        <h2>Create Account</h2>
+
+        <input type="text" id="name" placeholder="Enter name">
+        <input type="email" id="email" placeholder="Enter Email">
+        <input type="number" id="initialBalance" placeholder="Enter Initial Balance">
+
+        <button id="btnCreate">Create Account</button>
+
+    </section>
+
+    <!--Operaciones que permitira el banco-->
+    <section id="operations"> 
+
+        <h2>Bank Operations</h2>
+
+        <input type="text" id="accountName" placeholder="Enter Account Name">
+        <input type="number" id="amount" placeholder="Amount">
+
+        <button id="btnDeposit">Deposit</button>
+        <button id="btnWithdraw">Withdraw</button>
+        <button id="btnCheck">Check Balance</button>
+
+    </section>
+
+    <!--resultados-->
+    <section id="result">
+        <h2>Result</h2>
+
+        <p id="resultMessage"></p>
+    </section>
+
+    <section id="accounts">
+        <h2>Registered Accounts</h2>
+
+        <ul id = "accountList"></ul>
+    </section>
+
+<script src="script.js"></script>
+    
+</body>
+
+</html>
